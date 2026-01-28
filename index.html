@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>java script card</title>
+  <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body>
+
+  <!-- Fast Card Start  -->
+  <div class="max-w-1320">
+
+    <div class="flex items-center justify-center  h-250  m-auto py-20  bg-gray-800">
+      <div id="divOne" class="bg-white p-12 rounded-lg shadow-2xl border  w-full max-w-2xl text-center ">
+
+        <h1 class="text-3xl font-bold mb-8 text-gray-800" id="textOne">Wanna Play game?</h1>
+
+        <div class="mb-6">
+          <input id="inputOne" type="text" placeholder="What is your name"
+            class="w-full px-6 py-4 rounded-full border border-gray-300  focus:ring-blue-500 text-lg text-center bg-gray-50" />
+        </div>
+
+        <button id="BtnOne"
+          class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-12 rounded-full text-lg mb-6 transition duration-200">
+          Start Game
+        </button>
+        <div class="mt-10 hidden" id="errorone">
+          <h1 class="text-center text-white py-3 bg-red-500 font-bold rounded-lg" id="textTwo">Name Is Missing</h1>
+        </div>
+      </div>
+    </div>
+    <!-- Fast Card Start  -->
+
+    <!-- 2nd Player Section -->
+    <div id="sectionTwo" class=" hidden flex items-center justify-center min-h-screen bg-gray-800">
+      <div class="bg-white p-12 rounded-lg shadow-2xl border  w-full max-w-2xl text-center  ">
+        <h1 class="text-3xl font-bold mb-8 text-gray-800">Player - 1</h1>
+
+        <div class="mb-6">
+          <input id="inputTwo" type="text" placeholder="Give a number"
+            class="w-full px-6 py-4 rounded-full border border-gray-300  focus:ring-blue-500 text-lg text-center bg-gray-50" />
+        </div>
+
+        <button id="BtnTwo"
+          class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-12 rounded-full text-lg mb-6 transition duration-200">
+          Let’s Play
+        </button>
+        <div class="mt-10 hidden" id="errortwo">
+          <h1 class="text-center text-white py-3 bg-red-500 font-bold rounded-lg">Please give a number</h1>
+        </div>
+      </div>
+    </div>
+    <!-- 2nd Player Section End -->
+
+
+    <!-- 3rd Player Section Start -->
+     <div id="divThree" class=" hidden flex items-center justify-center min-h-screen bg-gray-800">
+      <div class="bg-white p-12 rounded-lg shadow-2xl border  w-full max-w-2xl text-center  ">
+        <h1 class="text-3xl font-bold mb-8 text-gray-800">Player - 2</h1>
+
+        <div class="mb-6">
+          <input id="inputThree" type="text" placeholder="What is your name"
+            class="w-full px-6 py-4 rounded-full border border-gray-300  focus:ring-blue-500 text-lg text-center bg-gray-50" />
+        </div>
+
+        <button id="btnThree"
+          class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-12 rounded-full text-lg mb-6 transition duration-200">
+          Let’s Play
+        </button>
+        <div class="mt-10 hidden" id="errorThree">
+          <h1 class="text-center text-white py-3 bg-red-500 font-bold rounded-lg">Please give a number</h1>
+        </div>
+      </div>
+    </div>
+    
+  <!-- 3rd Player Section Start -->
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
